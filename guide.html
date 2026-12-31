@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f7f5">
+<meta name="description" content="Refractively documentation: compatibility, controls, and development status.">
+<link rel="canonical" href="https://cherabear4.github.io/refractively-site/guide.html">
+<title>Documentation | Refractively</title>
+<link rel="icon" href="media/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+.guide{padding-block:64px 100px;max-width:860px}
+.guide h1{font-size:clamp(42px,7vw,80px);margin:0 0 20px}
+.guide h2{font-size:clamp(26px,4vw,40px);margin:44px 0 12px}
+.guide p,.guide li{font-size:16px;line-height:1.65;color:var(--muted)}
+.guide ul,.guide ol{padding-left:1.5em;margin:14px 0}
+.guide li+li{margin-top:8px}
+.guide a:not(.button){text-decoration:underline;text-underline-offset:4px}
+.guide .intro{font-size:20px;max-width:680px}
+.guide .notice{border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:30px}
+.guide .notice h2{font-size:22px;margin:0 0 8px}
+</style>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="shell navigation glass-surface" data-glass="nav">
+<a class="brand" href="index.html"><img src="media/mark.svg" width="28" height="28" alt="">refractively.</a><nav aria-label="Main navigation"><a href="index.html#overview">Overview</a><a href="index.html#release">Release</a><a href="guide.html" aria-current="page">Documentation</a></nav><a class="button nav-cta" href="https://www.instagram.com/refractively.app/" target="_blank" rel="noopener noreferrer">Follow development ↗</a>
+</div></header>
+<main class="shell guide" id="main">
+<h1>Documentation.</h1>
+<p class="intro">Everything to know about the Refractively desktop shell, from system requirements to everyday controls.</p>
+<div class="notice"><h2>Development preview</h2><p>Refractively 0.1.0 is currently in development. No public installer or download is available. A private portable candidate was smoke-tested on a developer's Windows 11 desktop; broader compatibility testing is still pending.</p></div>
+<h2>System requirements</h2>
+<ul><li>Windows 11 x64 with Explorer and a compatible graphics driver.</li><li><a href="https://developer.microsoft.com/microsoft-edge/webview2/#download-section">Microsoft Edge WebView2 Runtime</a>.</li><li><a href="https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist/">Microsoft Visual C++ x64 Redistributable</a>.</li></ul>
+<h2>Launcher and shell</h2><p>The launcher configures a native desktop companion. Enable or disable Refractively from the launcher; closing the launcher leaves the shell running. Disable it and wait for the stopped state before moving or deleting companion files. Startup is opt-in.</p>
+<p>Refractively does not replace Windows or install a custom system theme. Native window controls remain unchanged.</p>
+<h2>Dock and menu bar</h2><p>Move your pointer to the bottom edge to reveal the dock. Use it to launch or switch apps; the menu bar surfaces app menus where available and system status.</p>
+<h2>Search</h2><p>Tap the Windows key briefly, or open search via the menu-bar magnifier. Use the arrow keys, Enter and Esc. Ordinary Windows-key shortcuts pass through. Ctrl+Esc opens native Start.</p><p>The bounded local search catalog indexes app shortcuts and file and folder names, not file contents. It does not modify Windows indexing settings.</p>
+<h2>Glass and appearance</h2><p>Switch between liquid and frosted glass in the launcher. The native renderer uses Direct3D and live backdrop capture to displace sampled pixels near the surface edge. It is screen-space refraction rather than full scene ray tracing.</p>
+<h2>Compatibility and troubleshooting</h2><p>When testing, stop the shell normally before rebuilding or updating. If glass is degraded, try the frosted material. If a problem occurs, record the version, Windows build, monitor scaling, GPU and reproduction steps. Remove personal information from screenshots and logs before sharing them.</p>
+<h2>Notices</h2><p>The site uses <a href="media/Inter-OFL.txt">Inter under the SIL Open Font License</a> and a glass effect adapted from <a href="media/React-Bits-LICENSE.md">React Bits</a>. Refractively is an independent project, not affiliated with Apple or Microsoft.</p>
+</main><footer class="footer"><div class="shell footer-inner"><a class="brand" href="index.html"><img src="media/mark.svg" width="28" height="28" alt="">refractively.</a><p>Independent project. Not affiliated with Apple or Microsoft.</p><a href="https://www.instagram.com/refractively.app/">Instagram ↗</a></div></footer><script src="glass.js" defer></script></body></html>

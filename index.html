@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f7f5">
+<meta name="description" content="Refractively is a native Windows 11 desktop shell. A floating dock, menu bar, search and system controls with GPU-rendered glass.">
+<meta name="product-film" content="media/refractively-film-v4.mp4">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Refractively | A new desktop for Windows">
+<meta property="og:description" content="A native desktop shell for Windows 11. In development.">
+<meta property="og:image" content="https://cherabear4.github.io/refractively-site/media/refractively-film-poster.webp">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:url" content="https://cherabear4.github.io/refractively-site/">
+<link rel="canonical" href="https://cherabear4.github.io/refractively-site/">
+<title>Refractively | A new desktop for Windows</title>
+<link rel="icon" href="media/mark.svg" type="image/svg+xml">
+<link rel="preload" href="media/Inter-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="media/Inter-Medium.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="shell navigation glass-surface" data-glass="nav">
+    <a class="brand" href="#main" aria-label="Refractively home"><img src="media/mark.svg" width="28" height="28" alt="">refractively.</a>
+    <nav aria-label="Main navigation"><a href="#overview">Overview</a><a href="#release">Release</a><a href="guide.html">Documentation <span aria-hidden="true">↗</span></a></nav>
+    <a class="button nav-cta" href="#signup">Follow development <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main">
+  <section class="shell hero" aria-labelledby="hero-title">
+    <div class="hero-heading">
+      <h1 id="hero-title">A new desktop<br class="desktop-break"> for Windows.</h1>
+      <div class="hero-aside">
+        <p>A floating dock, menu bar, search and system controls, brought together in a native Windows shell.</p>
+        <div class="hero-cta"><a class="button" href="#signup">Follow development <span aria-hidden="true">↗</span></a><span class="availability">In development · Windows 11 x64</span></div>
+      </div>
+    </div>
+    <figure class="feature-film" id="product-showcase">
+      <div class="film-frame has-film">
+        <img id="film-poster" src="media/refractively-film-poster.webp" alt="Cinematic optical-glass opening frame from the Refractively product film" width="1920" height="1080" fetchpriority="high">
+        <div class="still-label glass-surface" data-glass="still" id="still-label">Product film</div>
+        <video id="product-film" controls muted playsinline preload="metadata" poster="media/refractively-film-poster.webp" aria-label="Refractively product film" hidden></video>
+      </div>
+      <figcaption><span id="film-caption">Product film</span><span>v0.1.0 · Windows 11</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="shell overview" id="overview" aria-labelledby="overview-title">
+    <div class="overview-intro">
+      <h2 id="overview-title">A different way to<br class="desktop-break"> use your desktop.</h2>
+      <p>Refractively works alongside Windows, not in place of it. Choose the parts you want to use, switch between refractive and frosted glass, or return to the original Windows taskbar at any time.</p>
+    </div>
+    <dl class="feature-list">
+      <div><dt>Dock</dt><dd>Favorites, magnified icons and native app menus.</dd></div>
+      <div><dt>Menu bar</dt><dd>App menus, clock and system status.</dd></div>
+      <div><dt>Search</dt><dd>Find applications and file names from the keyboard.</dd></div>
+      <div><dt>Controls</dt><dd>Quick access to everyday system controls.</dd></div>
+    </dl>
+    <p class="technical-note">Rendered in Rust with Direct3D. Real GPU backdrop sampling and refraction, not a web overlay.</p>
+  </section>
+
+  <section class="shell release" id="release" aria-labelledby="release-title">
+    <div class="release-inner">
+      <div class="release-intro"><h2 id="release-title">The development preview.</h2><p>Version 0.1.0 is being tested on the developer's machine. There is no public download available yet.</p><a class="plain-link" href="guide.html">Read the documentation <span aria-hidden="true">↗</span></a></div>
+      <div class="requirements"><h3>System requirements</h3><dl><div><dt>Operating system</dt><dd>Windows 11 x64</dd></div><div><dt>Graphics</dt><dd>Graphics driver</dd></div><div><dt>Runtime</dt><dd>WebView2</dd></div><div><dt>Dependencies</dt><dd>VC++ redistributable</dd></div></dl></div>
+    </div>
+  </section>
+
+  <section class="shell faq-section" id="faq" aria-labelledby="faq-title"><h2 id="faq-title">A few things to know.</h2><div class="faq">
+    <details><summary>Does it replace Windows?<span aria-hidden="true"></span></summary><p>No. It runs as a native desktop shell alongside Windows and does not modify system themes.</p></details>
+    <details><summary>Can I return to the Windows taskbar?<span aria-hidden="true"></span></summary><p>Yes. Disable Refractively from the launcher to restore the original taskbar.</p></details>
+    <details><summary>Do I have to keep the launcher open?<span aria-hidden="true"></span></summary><p>No. Configure your surfaces and materials once; the shell can run after closing the launcher.</p></details>
+    <details><summary>What can I search for?<span aria-hidden="true"></span></summary><p>App names and file names. Searching file contents is not supported.</p></details>
+    <details><summary>When can I download it?<span aria-hidden="true"></span></summary><p>Not yet. The development preview has only been tested on the developer's machine. Public availability has not been announced.</p></details>
+  </div></section>
+
+  <section class="shell signup" id="signup" aria-labelledby="signup-title"><div class="signup-inner">
+    <div><h2 id="signup-title">Be there for the first release.</h2><p>Follow development, product updates and release announcements.</p></div>
+    <div class="signup-fields"><a class="button" href="https://www.instagram.com/refractively.app/" target="_blank" rel="noopener noreferrer">Follow @refractively.app <span aria-hidden="true">↗</span></a></div>
+  </div></section>
+</main>
+<footer class="footer"><div class="shell footer-inner">
+  <a class="brand" href="#main"><img src="media/mark.svg" width="28" height="28" alt="">refractively.</a>
+  <p>Independent project. Not affiliated with Apple or Microsoft.</p>
+  <a href="guide.html">Documentation ↗</a>
+</div></footer>
+<script src="glass.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
